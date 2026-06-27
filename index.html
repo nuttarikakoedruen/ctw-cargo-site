@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CTW CARGO — Freight Forwarding from China to Thailand</title>
+  <meta name="description" content="CTW CARGO provides premium, end-to-end shipping services from China to Thailand, managed by experienced executives and a professional team." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ============================= TOP BAR ============================= -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__label">Leader in freight forwarding services from China to Thailand</span>
+      <div class="topbar__right">
+        <div class="topbar__social" aria-label="Social media">
+          <a href="#" data-modal-open="modal-line" class="social--line" aria-label="Line">L</a>
+          <a href="#" class="social--wa" aria-label="WhatsApp">W</a>
+          <a href="#" class="social--fb" aria-label="Facebook">f</a>
+        </div>
+        <div class="topbar__auth"><a href="#">Log in</a><span aria-hidden="true">|</span><a href="#">Register</a></div>
+        <nav class="lang" aria-label="Language"><a href="#" class="is-active">EN</a><a href="#">TH</a><a href="#">CN</a></nav>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================= HEADER ============================= -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html"><span class="brand__logo">CTW</span><span>CTW&nbsp;CARGO</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav"><span></span></button>
+      <nav class="main-nav" id="primary-nav" aria-label="Primary">
+        <ul class="main-nav__list">
+          <li class="main-nav__item"><a class="main-nav__link" href="index.html">Home page</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="about.html">About us</a></li>
+          <li class="main-nav__item has-dropdown">
+            <a class="main-nav__link" href="services.html">Our Services <i class="caret"></i></a>
+            <div class="dropdown">
+              <a href="service-freight-forwarding.html">Freight Forwarding</a>
+              <a href="service-customs-broker.html">Customs Broker</a>
+              <a href="service-trucking.html">Trucking Service</a>
+              <a href="how-to-order.html">How to order</a>
+            </div>
+          </li>
+          <li class="main-nav__item"><a class="main-nav__link" href="gallery.html">Wholesale Market</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="#news">News / Article</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================= HERO BANNER ============================= -->
+    <section class="home-hero">
+      <!-- TODO: replace with the real hero banner image (promotions, mascot, call-center) -->
+      <div class="img-ph home-hero__banner"></div>
+      <div class="container">
+        <!-- Quick action bar overlapping the banner -->
+        <div class="quick-bar">
+          <a class="quick-bar__item" href="#"><span class="ico">🧾</span> My Order</a>
+          <a class="quick-bar__item" href="#"><span class="ico">📍</span> Delivery Area</a>
+          <a class="quick-bar__item" href="#"><span class="ico">🛒</span> Order</a>
+          <a class="quick-bar__item" href="#"><span class="ico">💬</span> Quatation</a>
+        </div>
+
+        <!-- Tracking search -->
+        <form class="home-track" data-tracking-form>
+          <label class="visually-hidden" for="track">Tracking number</label>
+          <input id="track" type="text" placeholder="Tracking No." />
+          <button type="submit" class="btn btn--primary">Search</button>
+        </form>
+        <p data-tracking-result hidden class="text-center" style="margin-top:12px;color:var(--color-primary)"></p>
+
+        <!-- Intro -->
+        <div class="home-intro">
+          <h2>CTW CARGO</h2>
+          <p>CTW CARGO provides premium, end-to-end shipping services from China to Thailand, managed by experienced executives and a professional team.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICE INTRO (list + video) ===================== -->
+    <section class="section" style="padding-top:48px">
+      <div class="container">
+        <div class="svc-intro">
+          <div class="svc-list">
+            <div class="svc-item">
+              <div class="svc-item__head"><span class="svc-item__icon">🚚</span><span class="svc-item__title">EK road transportation service.</span></div>
+              <p class="svc-item__desc">The transit time is approximately 4–6 days.</p>
+              <p class="svc-item__desc">Convenient, fast, and cost-effective—making importing goods easy for you.</p>
+            </div>
+            <div class="svc-item">
+              <div class="svc-item__head"><span class="svc-item__icon">🚢</span><span class="svc-item__title">SEA freight service.</span></div>
+              <p class="svc-item__desc">The transit time is approximately 12–18 days.</p>
+              <p class="svc-item__desc">Affordable and secure, ideal for large and heavy goods.</p>
+            </div>
+            <div class="svc-item">
+              <div class="svc-item__head"><span class="svc-item__icon">📦</span><span class="svc-item__title">Transportation service by customer's</span></div>
+              <p class="svc-item__desc">The transit time is approximately 4–6 days.</p>
+              <p class="svc-item__desc">Import documents and shipping papers are issued under the customer's name, whether an individual or a legal entity.</p>
+            </div>
+          </div>
+          <!-- TODO: replace placeholder with the real YouTube embed (set the video id). -->
+          <div class="video-embed">
+            <!-- <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="CTW CARGO" allowfullscreen></iframe> -->
+            <div class="img-ph" data-label="CTW CARGO video"></div>
+            <span class="play" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LOGISTICS SERVICES PANEL ===================== -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="logi-panel">
+          <h2 class="logi-panel__title">Logistics Services</h2>
+          <div class="logi-grid">
+            <div class="logi-col">
+              <h3>Freight Forwarding</h3>
+              <p>We provide comprehensive freight forwarding solutions, managing your shipments from origin to destination worldwide. Whether by sea or air, our experienced team handles transportation planning, documentation, and customs procedures to ensure your cargo moves efficiently, safely, and on schedule.</p>
+            </div>
+            <div class="logi-col">
+              <h3>Customs Broker</h3>
+              <p>We provide complete customs clearance services for both import and export shipments. Our experienced customs specialists assist with customs declarations, document preparation, and compliance requirements, helping reduce paperwork complexity, minimize risks from errors, and ensure smooth, accurate, and legally compliant customs clearance.</p>
+            </div>
+            <div class="logi-col">
+              <h3>Trucking Service</h3>
+              <p>We provide professional trucking and container haulage services covering destinations nationwide. Our services are fast, reliable, and secure, supporting the transportation of all types of cargo. With real-time tracking systems, customers can monitor shipment status throughout the delivery process.</p>
+            </div>
+          </div>
+          <div class="logi-panel__cta"><a href="services.html" class="btn btn--primary">View More</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FULL-WIDTH IMAGE STRIP ===================== -->
+    <!-- TODO: replace placeholders with the real logistics photo strip -->
+    <div class="img-strip" aria-hidden="true">
+      <div class="img-ph" data-label="Ship"></div>
+      <div class="img-ph" data-label="Truck"></div>
+      <div class="img-ph" data-label="Worker"></div>
+      <div class="img-ph" data-label="Parcel"></div>
+      <div class="img-ph" data-label="Delivery"></div>
+    </div>
+
+    <!-- ===================== ADDITIONAL SERVICES (navy) ===================== -->
+    <section class="section addon">
+      <div class="container">
+        <h2 class="addon__title">Additional services</h2>
+        <div class="addon__inner">
+          <!-- TODO: replace with the real China-market collage image -->
+          <div class="addon__media"><div class="img-ph" data-label="China wholesale markets"></div></div>
+          <div class="addon__grid">
+            <div class="addon__item">
+              <span class="addon__ico">🤝</span>
+              <div><h4>Assistance in negotiating with suppliers in China.</h4>
+              <p>Assistance in negotiating to reduce product costs in the wholesale markets of Guangzhou, Yiwu, and Foshan, along with ordering services.</p></div>
+            </div>
+            <div class="addon__item">
+              <span class="addon__ico">🛍️</span>
+              <div><h4>Product ordering service from Chinese websites.</h4>
+              <p>Product ordering service from leading Chinese websites like Taobao, 1688, and Tmall. Easy ordering, fast delivery, anytime, anywhere, directly to the customer's hands.</p></div>
+            </div>
+            <div class="addon__item">
+              <span class="addon__ico">✈️</span>
+              <div><h4>Guided wholesale market tours in China, including Guangzhou, Yiwu, and Foshan (Go to China).</h4>
+              <p>Travel to China to personally select products at wholesale markets, with services including hotel booking and airport transfer.</p></div>
+            </div>
+            <div class="addon__item">
+              <span class="addon__ico">💳</span>
+              <div><h4>Product payment deposit service.</h4>
+              <p>Assistance in making payments directly to Chinese suppliers without intermediaries.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY US ===================== -->
+    <section class="section">
+      <div class="container text-center">
+        <h2 class="section__title heading-underline">A leader in comprehensive shipping services from China to Thailand.</h2>
+        <p class="section__subtitle">With a professional team experienced in China–Thailand logistics.</p>
+        <div class="why__grid">
+          <div class="why__item"><div class="why__badge">🚛</div><div class="why__label">Expert in transportation</div></div>
+          <div class="why__item"><div class="why__badge">⏱️</div><div class="why__label">Fast and on time</div></div>
+          <div class="why__item"><div class="why__badge">🔒</div><div class="why__label">Safe and secure</div></div>
+          <div class="why__item"><div class="why__badge">📦</div><div class="why__label">Last Mile Delivery</div></div>
+          <div class="why__item"><div class="why__badge">📍</div><div class="why__label">Real-time product tracking</div></div>
+          <div class="why__item"><div class="why__badge">👍</div><div class="why__label">Convenient and easy to use</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NEWS & ARTICLES ===================== -->
+    <section class="section" id="news" style="padding-top:0">
+      <div class="container">
+        <div class="news-row">
+          <!-- News -->
+          <div class="news-col">
+            <h2 class="news-col__title">News</h2>
+            <!-- TODO: replace with real news items / CMS feed -->
+            <article class="news-item">
+              <div class="news-item__thumb"><div class="img-ph" data-label="News"></div></div>
+              <div><h3 class="news-item__title">Holiday schedule April – May 2568</h3>
+              <p class="news-item__excerpt">TODO: News excerpt was not provided as a Figma text variable. Add the article summary here.</p></div>
+            </article>
+            <article class="news-item">
+              <div class="news-item__thumb"><div class="img-ph" data-label="News"></div></div>
+              <div><h3 class="news-item__title">Announcement: download the CTW CARGO Application</h3>
+              <p class="news-item__excerpt">TODO: News excerpt was not provided as a Figma text variable. Add the article summary here.</p></div>
+            </article>
+          </div>
+          <!-- Articles (navy panel) -->
+          <div class="articles-panel">
+            <h2 class="news-col__title">Articles</h2>
+            <article class="news-item">
+              <div class="news-item__thumb"><div class="img-ph" data-label="Article"></div></div>
+              <div><h3 class="news-item__title">Importing goods from China — what to look out for</h3>
+              <p class="news-item__excerpt">TODO: Article excerpt was not provided as a Figma text variable.</p></div>
+            </article>
+            <article class="news-item">
+              <div class="news-item__thumb"><div class="img-ph" data-label="Article"></div></div>
+              <div><h3 class="news-item__title">10 popular product markets in China</h3>
+              <p class="news-item__excerpt">TODO: Article excerpt was not provided as a Figma text variable.</p></div>
+            </article>
+            <div class="articles-panel__cta"><a href="#" class="btn btn--ghost btn--sm">View all</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="container footer__main">
+      <div class="footer__row1">
+        <a class="brand" href="index.html"><span class="brand__logo">CTW</span><span>CTW&nbsp;CARGO</span></a>
+        <div class="footer__qrs">
+          <div class="footer__qr"><div class="img-ph" data-label="Logistics"></div>Logistics</div>
+          <div class="footer__qr"><a href="#" data-modal-open="modal-line"><div class="img-ph" data-label="LINE"></div></a>LINE</div>
+          <div class="footer__qr"><a href="#" data-modal-open="modal-wechat"><div class="img-ph" data-label="WeChat"></div></a>WeChat</div>
+        </div>
+        <div class="footer__apps">
+          <span class="app-badge">▶ Google Play</span>
+          <span class="app-badge"> App Store</span>
+        </div>
+      </div>
+      <div class="footer__row2">
+        <div class="footer__row2-left">
+          <nav class="footer__bottom-menu" aria-label="Footer">
+            <a href="#">Terms and Conditions</a>
+            <a href="how-to-order.html">How to order</a>
+            <a href="gallery.html">Chinese Wholesale Markets</a>
+            <a href="#">Cost Calculation</a>
+            <a href="#">Product Types</a>
+            <a href="#">FAQ</a>
+            <a href="contact.html">Contact Us</a>
+          </nav>
+          <div class="footer__social" aria-label="Social media">
+            <a href="#" data-modal-open="modal-line" aria-label="Line">L</a>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">◎</a>
+            <a href="#" aria-label="YouTube">▶</a>
+            <a href="#" aria-label="TikTok">♪</a>
+          </div>
+        </div>
+        <div class="footer__row2-right">
+          <div>Tell. 02-114-3402</div>
+          <div>Monday - Saturday, 8:30 AM - 5:30 PM</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__copybar">© 2021 Copyright, CTW Cargo | All rights reserved.</div>
+  </footer>
+
+  <!-- ============================= MODALS (shared component) ============================= -->
+  <div class="modal" id="modal-line" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-line-title">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog">
+      <button class="modal__close" data-modal-close aria-label="Close">×</button>
+      <div class="modal__qr"><div class="img-ph" data-label="LINE QR"></div></div>
+      <h3 class="modal__title" id="modal-line-title">Scan the QR code to add as a friend on Line</h3>
+      <p class="modal__text">Open your Line app and use the in-app QR code reader.</p>
+    </div>
+  </div>
+  <div class="modal" id="modal-wechat" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-wechat-title">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog">
+      <button class="modal__close" data-modal-close aria-label="Close">×</button>
+      <div class="modal__qr"><div class="img-ph" data-label="WeChat QR"></div></div>
+      <h3 class="modal__title" id="modal-wechat-title">Scan the QR code to add as a friend on WeChat</h3>
+      <p class="modal__text">Open your WeChat app and use the in-app QR code reader.</p>
+    </div>
+  </div>
+
+  <div class="floating">
+    <button data-modal-open="modal-line" aria-label="Chat on Line">L</button>
+    <button class="to-top" aria-label="Back to top">↑</button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

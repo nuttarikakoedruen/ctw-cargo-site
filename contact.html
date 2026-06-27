@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — CTW CARGO</title>
+  <meta name="description" content="Contact CTW CARGO — Thailand office, China office, and careers." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__label">Leader in freight forwarding services from China to Thailand</span>
+      <div class="topbar__right">
+        <div class="topbar__social" aria-label="Social media">
+          <a href="#" data-modal-open="modal-line" class="social--line" aria-label="Line">L</a>
+          <a href="#" class="social--wa" aria-label="WhatsApp">W</a>
+          <a href="#" class="social--fb" aria-label="Facebook">f</a>
+        </div>
+        <div class="topbar__auth"><a href="#">Log in</a><span aria-hidden="true">|</span><a href="#">Register</a></div>
+        <nav class="lang" aria-label="Language"><a href="#" class="is-active">EN</a><a href="#">TH</a><a href="#">CN</a></nav>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html"><span class="brand__logo">CTW</span><span>CTW&nbsp;CARGO</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav"><span></span></button>
+      <nav class="main-nav" id="primary-nav" aria-label="Primary">
+        <ul class="main-nav__list">
+          <li class="main-nav__item"><a class="main-nav__link" href="index.html">Home page</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="about.html">About us</a></li>
+          <li class="main-nav__item has-dropdown">
+            <a class="main-nav__link" href="services.html">Our Services <i class="caret"></i></a>
+            <div class="dropdown">
+              <a href="service-freight-forwarding.html">Freight Forwarding</a>
+              <a href="service-customs-broker.html">Customs Broker</a>
+              <a href="service-trucking.html">Trucking Service</a>
+              <a href="how-to-order.html">How to order</a>
+            </div>
+          </li>
+          <li class="main-nav__item"><a class="main-nav__link" href="gallery.html">Wholesale Market</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="#news">News / Article</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero hero--page">
+      <div class="hero__media"><div class="img-ph" data-label="Contact Us"></div></div>
+      <div class="container hero__inner">
+        <nav aria-label="Breadcrumb"><ul class="breadcrumb breadcrumb--on-dark"><li><a href="index.html">Home</a></li><li><span aria-current="page">Contact Us</span></li></ul></nav>
+        <h1 class="hero__title">Contact Us</h1>
+        <div class="hero-tabs" data-tabs data-tabs-scope="#contact-panels" role="tablist">
+          <button data-tab="th" class="is-active" role="tab" aria-selected="true">Thailand Office</button>
+          <button data-tab="cn" role="tab" aria-selected="false">Office in China</button>
+          <button data-tab="work" role="tab" aria-selected="false">Work with us</button>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="contact-panels">
+      <div class="container">
+        <!-- Thailand Office -->
+        <div data-tab-panel="th" class="tab-panel is-active">
+          <div class="media-row" style="align-items:flex-start">
+            <div>
+              <h2 class="section__title" style="text-align:left">Thailand Office</h2>
+              <p>To inquire about our services and create a shipping mark, contact the relevant department below.</p>
+              <div class="table-wrap" style="box-shadow:none">
+                <table class="table">
+                  <tbody>
+                    <tr><td><strong>Customer Service Department</strong></td><td>02-114-3402</td></tr>
+                    <tr><td><strong>Warehouse Department</strong></td><td>02-114-3088 <!-- TODO: confirm number from Figma --></td></tr>
+                    <tr><td><strong>Logistics Customer Services</strong></td><td>099-xxx-xxxx <!-- TODO: confirm number from Figma --></td></tr>
+                    <tr><td><strong>Human Resource</strong></td><td>081-379-2701 <!-- TODO: confirm number from Figma --></td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="footer__contact" style="margin-top:16px"><strong>Opening hours:</strong> Monday - Saturday, 8:30 AM - 5:30 PM</p>
+            </div>
+            <!-- Contact form -->
+            <div class="card"><div class="card__body" style="padding:32px">
+              <h3 class="card__title">Send us a message</h3>
+              <form class="form" data-contact-form novalidate>
+                <div class="form-row">
+                  <div class="field"><label for="c-name">Name <span class="req">*</span></label>
+                    <input class="input" id="c-name" name="name" required placeholder="Your name" />
+                    <span class="field__error">Please enter your name.</span></div>
+                  <div class="field"><label for="c-phone">Phone</label>
+                    <input class="input" id="c-phone" name="phone" placeholder="Your phone number" /></div>
+                </div>
+                <div class="field"><label for="c-email">Email <span class="req">*</span></label>
+                  <input class="input" type="email" id="c-email" name="email" required placeholder="you@example.com" />
+                  <span class="field__error">Please enter a valid email address.</span></div>
+                <div class="field"><label for="c-subject">Subject</label>
+                  <select class="select" id="c-subject" name="subject">
+                    <option>General enquiry</option><option>Freight Forwarding</option>
+                    <option>Customs Broker</option><option>Trucking Service</option><option>Work with us</option>
+                  </select></div>
+                <div class="field"><label for="c-msg">Message <span class="req">*</span></label>
+                  <textarea class="textarea" id="c-msg" name="message" required placeholder="How can we help?"></textarea>
+                  <span class="field__error">Please enter a message.</span></div>
+                <label class="checkbox"><input type="checkbox" required /> I agree to be contacted regarding my enquiry.</label>
+                <button type="submit" class="btn btn--accent btn--lg btn--block">Send message</button>
+                <p data-form-note hidden style="color:var(--color-success);font-weight:600;margin:0"></p>
+              </form>
+            </div></div>
+          </div>
+          <div class="img-ph" data-label="Map — Thailand Office" style="height:320px;margin-top:40px"></div>
+        </div>
+        <!-- Office in China -->
+        <div data-tab-panel="cn" class="tab-panel">
+          <h2 class="section__title" style="text-align:left">Office in China</h2>
+          <p>Our China-based team supports sourcing, warehousing in Guangzhou, and outbound transport to Thailand.</p>
+          <!-- TODO: China office address & phone numbers were not provided as Figma text variables. -->
+          <div class="grid grid-3">
+            <div class="card"><div class="card__body"><h3 class="card__title">Guangzhou Warehouse</h3><p class="card__text">TODO: address &amp; contact details.</p></div></div>
+            <div class="card"><div class="card__body"><h3 class="card__title">Sourcing Support</h3><p class="card__text">TODO: address &amp; contact details.</p></div></div>
+            <div class="card"><div class="card__body"><h3 class="card__title">WeChat</h3><p class="card__text">Add us on WeChat.</p><a class="btn btn--outline btn--sm" href="#" data-modal-open="modal-wechat">Show QR</a></div></div>
+          </div>
+        </div>
+        <!-- Work with us -->
+        <div data-tab-panel="work" class="tab-panel">
+          <h2 class="section__title" style="text-align:left">Work with us</h2>
+          <p>Interested in joining CTW CARGO or partnering with us? Send your details and our HR team will be in touch.</p>
+          <!-- TODO: open positions / partner info not provided in Figma variables. -->
+          <div class="grid grid-2">
+            <div class="card"><div class="card__body"><h3 class="card__title">Careers</h3><p class="card__text">TODO: list open positions.</p><a class="btn btn--primary btn--sm" href="#contact-panels">Apply now</a></div></div>
+            <div class="card"><div class="card__body"><h3 class="card__title">Become a partner</h3><p class="card__text">TODO: partnership details.</p><a class="btn btn--outline btn--sm" href="#contact-panels">Get in touch</a></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer__main">
+      <div class="footer__row1">
+        <a class="brand" href="index.html"><span class="brand__logo">CTW</span><span>CTW&nbsp;CARGO</span></a>
+        <div class="footer__qrs">
+          <div class="footer__qr"><div class="img-ph" data-label="Logistics"></div>Logistics</div>
+          <div class="footer__qr"><a href="#" data-modal-open="modal-line"><div class="img-ph" data-label="LINE"></div></a>LINE</div>
+          <div class="footer__qr"><a href="#" data-modal-open="modal-wechat"><div class="img-ph" data-label="WeChat"></div></a>WeChat</div>
+        </div>
+        <div class="footer__apps"><span class="app-badge">&#9658; Google Play</span><span class="app-badge">&#63743; App Store</span></div>
+      </div>
+      <div class="footer__row2">
+        <div class="footer__row2-left">
+          <nav class="footer__bottom-menu" aria-label="Footer">
+            <a href="#">Terms and Conditions</a><a href="how-to-order.html">How to order</a>
+            <a href="gallery.html">Chinese Wholesale Markets</a><a href="#">Cost Calculation</a>
+            <a href="#">Product Types</a><a href="#">FAQ</a><a href="contact.html">Contact Us</a>
+          </nav>
+          <div class="footer__social" aria-label="Social media">
+            <a href="#" data-modal-open="modal-line" aria-label="Line">L</a>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">&#9678;</a>
+            <a href="#" aria-label="YouTube">&#9658;</a>
+            <a href="#" aria-label="TikTok">&#9834;</a>
+          </div>
+        </div>
+        <div class="footer__row2-right">
+          <div>Tell. 02-114-3402</div>
+          <div>Monday - Saturday, 8:30 AM - 5:30 PM</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__copybar">&copy; 2021 Copyright, CTW Cargo | All rights reserved.</div>
+  </footer>
+  <div class="modal" id="modal-line" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-line-title">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog">
+      <button class="modal__close" data-modal-close aria-label="Close">&times;</button>
+      <div class="modal__qr"><div class="img-ph" data-label="LINE QR"></div></div>
+      <h3 class="modal__title" id="modal-line-title">Scan the QR code to add as a friend on Line</h3>
+      <p class="modal__text">Open your Line app and use the in-app QR code reader.</p>
+    </div>
+  </div>
+  <div class="modal" id="modal-wechat" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-wechat-title">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog">
+      <button class="modal__close" data-modal-close aria-label="Close">&times;</button>
+      <div class="modal__qr"><div class="img-ph" data-label="WeChat QR"></div></div>
+      <h3 class="modal__title" id="modal-wechat-title">Scan the QR code to add as a friend on WeChat</h3>
+      <p class="modal__text">Open your WeChat app and use the in-app QR code reader.</p>
+    </div>
+  </div>
+  <div class="floating">
+    <button data-modal-open="modal-line" aria-label="Chat on Line">L</button>
+    <button class="to-top" aria-label="Back to top">&uarr;</button>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
